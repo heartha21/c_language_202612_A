@@ -30,6 +30,7 @@ void main()
 	printf("k\t");
 	printf("hihi \n\n");
 
+
 	//-----------------------------------------------------
 	// printf escaple 문자 : %d : 정수형, %c : 단일문자, %s : 문자열, %f : 실수형 
 	printf("a = %d\n", aa);
